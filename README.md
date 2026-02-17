@@ -32,7 +32,14 @@ cd linux_kernel_builder
 poetry install
 ```
 
-4. Run migrations:
+4. (Optional) Set up environment variables:
+```bash
+export DJANGO_SECRET_KEY='your-secret-key-here'
+```
+
+For production deployments, always set a secure `DJANGO_SECRET_KEY` environment variable.
+
+5. Run migrations:
 ```bash
 poetry run python manage.py migrate
 ```
