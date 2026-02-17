@@ -129,7 +129,7 @@ poetry run python manage.py test
 This project supports Python 3.9 through 3.13. The `pyproject.toml` file specifies:
 
 ```toml
-requires-python = "^3.9"
+requires-python = ">=3.9,<4.0"
 ```
 
 Django 4.2 LTS is used as it provides the best compatibility across Python 3.9-3.13 while maintaining long-term support.
